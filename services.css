@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f4f0;
+    color: #25251f;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 6%;
+    gap: 20px;
+}
+
+.logo {
+    font-family: Georgia, serif;}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    color: #25251f;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+header p {
+    font-size: 14px;
+}
+
+.title {
+    padding: 70px 8% 40px;
+}
+
+.title h1 {
+    font-family: Georgia, serif;
+    font-size: 65px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.title p {
+    font-size: 17px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 25px 8% 90px;
+}
+
+article {
+    background-color: #e5e2da;
+    display: flex;
+    flex-direction: column;
+}
+
+article img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.service-text {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+}
+
+.service-text h2 {
+    font-family: Georgia, serif;
+    font-size: 29px;
+    margin-bottom: 20px;
+}
+
+.service-text p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.service-text a {
+    display: inline-block;
+    text-decoration: none;
+    color: #25251f;
+    border: 1px solid #25251f;
+    padding: 12px 25px;
+    margin-top: auto;
+    font-size: 14px;
+}
+
+.service-text a:hover {
+    background-color: #25251f;
+    color: white;
+}
+
+footer {
+    background-color: #dcd9d0;
+    padding: 55px 7% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr auto;
+    align-items: start;
+    gap: 35px;
+}
+
+.footer-brand h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    letter-spacing: 4px;
+}
+
+.footer-brand p {
+    letter-spacing: 5px;
+    font-size: 10px;
+    margin-top: 8px;
+}
+
+.footer-contact p,
+.footer-policy p {
+    font-size: 13px;
+    line-height: 2;
+}
+
+.socials {
+    display: flex;
+    gap: 18px;
+}
+
+.socials i {
+    font-size: 23px;
+}
+
+.socials i:hover {
+    color: #77756a;
+}
+
+.copyright {
+    border-top: 1px solid #b9b6ac;
+    margin-top: 40px;
+    padding-top: 20px;
+    font-size: 12px;
+}
+
+
+#menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+}
+
+.menu-icon span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background-color: #25251f;
+    margin: 5px 0;
+}
+
+@media (max-width: 750px) {
+    header {
+        position: relative;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 25px 6%;
+    }
+
+    header p {
+        display: none;
+    }
+
+    .menu-icon {
+        display: block;
+        cursor: pointer;
+        margin: 0;
+    }
+
+    header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #f5f4f0;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 30px;
+        z-index: 10;
+    }
+
+    #menu-toggle:checked ~ nav {
+        display: flex;
+    }
+}
+
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .services {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .title {
+        padding: 50px 25px 25px;
+    }
+
+    .title h1 {
+        font-size: 43px;
+    }
+
+    .services {
+        padding: 25px 25px 60px;
+    }
+
+    article img {
+        height: 280px;
+    }
+
+    .service-text {
+        padding: 25px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        text-align: center;
+    }
+
+    .socials {
+        justify-content: center;
+    }
+}

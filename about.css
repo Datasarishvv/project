@@ -1,0 +1,290 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f4f0;
+    color: #25251f;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 6%;
+    gap: 20px;
+}
+
+.logo {
+    font-family: Georgia, serif;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    color: #25251f;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+header p {
+    font-size: 14px;
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: #e5e2da;
+}
+
+.about img {
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+}
+
+.about-text {
+    padding: 70px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+
+.about-text h1 {
+    font-family: Georgia, serif;
+    font-size: 60px;
+    margin-bottom: 30px;
+}
+
+.about-text h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.about-text p {
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.about-text a {
+    display: inline-block;
+    background-color: #25251f;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    margin-top: 15px;
+}
+
+.about-text a:hover {
+    background-color: #77756a;
+}
+
+.philosophy {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+    padding: 90px 10%;
+}
+
+.philosophy h2 {
+    font-family: Georgia, serif;
+    font-size: 43px;
+    margin-bottom: 25px;
+}
+
+.philosophy p {
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.philosophy img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+footer {
+    background-color: #dcd9d0;
+    padding: 55px 7% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr auto;
+    align-items: start;
+    gap: 35px;
+}
+
+.footer-brand h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 28px;
+}
+
+.footer-brand p {
+    font-size: 10px;
+    margin-top: 8px;
+}
+
+.footer-contact p,
+.footer-policy p {
+    font-size: 13px;
+    line-height: 2;
+}
+
+.socials {
+    display: flex;
+    gap: 18px;
+}
+
+.socials i {
+    font-size: 23px;
+}
+
+.socials i:hover {
+    color: #77756a;
+}
+
+.copyright {
+    border-top: 1px solid #b9b6ac;
+    margin-top: 40px;
+    padding-top: 20px;
+    font-size: 12px;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+}
+
+.menu-icon span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background-color: #25251f;
+    margin: 5px 0;
+}
+
+@media (max-width: 750px) {
+    header {
+        position: relative;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 25px 6%;
+    }
+
+    header p {
+        display: none;
+    }
+
+    .menu-icon {
+        display: block;
+        cursor: pointer;
+        margin: 0;
+    }
+
+    header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #f5f4f0;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 30px;
+        z-index: 10;
+    }
+
+    #menu-toggle:checked ~ nav {
+        display: flex;
+    }
+}
+
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .about,
+    .philosophy {
+        grid-template-columns: 1fr;
+    }
+
+    .about img {
+        height: 450px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .about img {
+        height: 350px;
+    }
+
+    .about-text {
+        padding: 50px 25px;
+    }
+
+    .about-text h1 {
+        font-size: 42px;
+    }
+
+    .about-text h2 {
+        font-size: 28px;
+    }
+
+    .philosophy {
+        padding: 50px 25px;
+        gap: 30px;
+    }
+
+    .philosophy h2 {
+        font-size: 32px;
+    }
+
+    .philosophy img {
+        height: 300px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        text-align: center;
+    }
+
+    .socials {
+        justify-content: center;
+    }
+}
